@@ -1,0 +1,134 @@
+/* Общие базовые стили */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ: ИНДЕКС (Главная) --- */
+.page-index h1 {
+    background-image: linear-gradient(yellow, blue);
+    color: white;
+    text-align: center;
+}
+.page-index h1:hover {
+    background-image: linear-gradient(blue, yellow);
+    color: black;
+    transition: all 1s ease-in;
+}
+.page-index .link-header {
+    background-image: linear-gradient(black, white, orange);
+    color: lightblue;
+    display: inline-block;
+    text-decoration: none;
+}
+.page-index .link-header:hover {
+    background-image: linear-gradient(orange, white, black);
+    color: gray;
+    transition: all 2s ease-out;
+    transform: scale(2);
+    text-align: center;
+}
+.page-index .link-nav {
+    margin-right: 15px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ: ОБО МНЕ (info.html) --- */
+.page-info {
+    background-color: black;
+}
+.page-info .link-header {
+    background-color: yellow;
+    color: blue;
+    text-decoration: none;
+}
+.page-info h1 {
+    color: white;
+    background-color: aquamarine;
+}
+.page-info ul {
+    color: black;
+    background-color: white;  
+}
+.page-info .link-header:hover {
+    color: aqua;
+    background-color: rgb(240, 140, 140);
+}
+.page-info ul:hover {
+    background-color: gray;
+    color: white;
+}
+.page-info h1:hover {
+    background-color: white;
+    color: aquamarine;
+}
+.page-info .trala {
+    display: flex;
+    gap: 10px;
+}
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ: МОИ САЙТЫ (mysites.html) --- */
+.page-mysites .link-text {
+    color: white;
+    background-color: black;
+    text-decoration: none;
+}
+.page-mysites .link-text:hover {
+    color: black;
+    background-color: white;
+    text-decoration: none;
+    transition: all 1s linear;
+}
+.page-mysites h1 {
+    background-color: lightblue;
+    color: gray;
+    transition: all 1s ease-in;
+    text-align: center;
+}
+.page-mysites h1:hover {
+    background-image: linear-gradient(green, white, red);
+    color: lightblue;
+    transform: scale(0.7);
+    text-align: center;
+}
+.page-mysites .link-header {
+    background-color: rgba(216, 212, 174, 0.712);
+    color: white;
+    text-decoration: none;
+}
+.page-mysites .link-header:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 5px 5px 3px 0px;
+    transition: all 2s linear;
+    background-image: linear-gradient(white, blue, red);
+}
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ: ПОЛЕЗНАЯ ИНФОРМАЦИЯ (useful.html) --- */
+.page-useful h1 {
+    background-image: linear-gradient(yellow, blue);
+    color: white;
+    text-align: center;
+}
+.page-useful h1:hover {
+    background-image: linear-gradient(blue, yellow);
+    color: black;
+    transition: all 1s ease-in;
+}
+.page-useful .link-header {
+    background-image: linear-gradient(black, white, orange);
+    color: lightblue;
+    text-decoration: none;
+}
+.page-useful .link-header:hover {
+    background-image: linear-gradient(orange, white, black);
+    color: gray;
+    transition: all 2s ease-out;
+    transform: scale(2);
+    text-align: center;
+}
+.page-useful .link-text {
+    color: #007bff;
+}
